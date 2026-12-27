@@ -1,6 +1,4 @@
-# Hi, I’m Alessio Nicolai
-
-I built **[InkBook](https://github.com/mrprince87/inkbook)**, a free companion app for Disney Lorcana players.
+**Data professional and leader.** Creator of **[InkBook](https://github.com/mrprince87/inkbook)**, a free companion app for Disney Lorcana players.
 
 <!-- inkbook -->
 <p align="center">
