@@ -36,4 +36,5 @@ Connect your Ravensburger Play Hub profile to revisit past events and opponents.
 
 </details>
 
+<!-- US App Store listing verified in December 2026 -->
 <!-- /inkbook -->
