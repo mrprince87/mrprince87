@@ -1,0 +1,32 @@
+name: Sync InkBook on my profile
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '48 */6 * * *'
+permissions:
+  contents: write
+concurrency: profile-sync
+jobs:
+  sync:
+    if: github.repository == 'mrprince87/mrprince87' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: node --test .github/profile.test.mjs
+      - run: node .github/profile.mjs
+      - name: Publish changed profile content
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- README.md
+          if git diff --cached --quiet; then
+            echo "Profile is up to date."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Sync InkBook from its public showcase"
+          git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:main
