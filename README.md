@@ -2,12 +2,12 @@
 
 <!-- inkbook -->
 <p align="center">
-  <a href="https://github.com/mrprince87/inkbook#on-tournament-day"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/72/e3/b8/72e3b8a6-b6d1-fa46-f168-ebd32a68abe5/01-home.png/320x480bb.jpg" width="31%" alt="Home feed with a live pairing, table number and round timer"></a>
-  <a href="https://github.com/mrprince87/inkbook#on-tournament-day"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/58/3f/3e/583f3e27-3c83-ac9e-87d7-262d270654cd/02-lore-counter.png/320x480bb.jpg" width="31%" alt="Two-player lore counter with the round timer between the scores"></a>
-  <a href="https://github.com/mrprince87/inkbook#between-events"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/03/96/fe/0396feac-a625-96bd-3fee-0fdfed897087/04-share-recap.png/320x480bb.jpg" width="31%" alt="Tournament recap card with options for sharing results"></a>
+  <a href="https://github.com/mrprince87/inkbook#on-tournament-day"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/87/b1/7a/87b17ae9-164d-cad8-871c-eca76177df44/01-home.png/320x480bb.jpg" width="31%" alt="Home feed with a live pairing, table number and round timer"></a>
+  <a href="https://github.com/mrprince87/inkbook#on-tournament-day"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/45/ba/6e/45ba6e1e-f4c4-8f37-36de-0b31a8419229/02-lore-counter.png/320x480bb.jpg" width="31%" alt="Two-player lore counter with the round timer between the scores"></a>
+  <a href="https://github.com/mrprince87/inkbook#between-events"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/75/c3/fc/75c3fc14-a008-4fbc-2f33-eedb75f93f6a/04-share-recap.png/320x480bb.jpg" width="31%" alt="Tournament recap card with options for sharing results"></a>
 </p>
 
-**[Explore InkBook](https://github.com/mrprince87/inkbook)** · [Download on the App Store](https://apps.apple.com/us/app/id6794263817) · [What’s new in 1.1.17](https://github.com/mrprince87/inkbook/blob/main/RELEASES.md)
+**[Explore InkBook](https://github.com/mrprince87/inkbook)** · [Download on the App Store](https://apps.apple.com/us/app/id6794263817) · [What’s new in 1.2.0](https://github.com/mrprince87/inkbook/blob/main/RELEASES.md)
 
 **Find your table.** Get a notification when pairings go up. Open Home to see who you’re playing, where to sit and how much time is left. Pin your event to the top of Home or use the quick switcher to move between tournaments.
 
@@ -19,9 +19,13 @@
 <summary>More InkBook features</summary>
 
 <p align="center">
-  <a href="https://github.com/mrprince87/inkbook#on-tournament-day"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f8/05/dc/f805dc42-0e60-5698-0514-bbae9e4202ca/03-standings.png/320x480bb.jpg" width="31%" alt="Tournament standings with points and records by round"></a>
-  <a href="https://github.com/mrprince87/inkbook#between-events"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/04/0a/a9/040aa9ff-9338-5d2e-f43c-2b26463cfe92/05-explore-stores.png/320x480bb.jpg" width="31%" alt="Explore map showing nearby stores and events"></a>
-  <a href="https://github.com/mrprince87/inkbook#between-events"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4d/89/a1/4d89a14e-e4ab-481a-3824-88d218864a34/06-dlc-london-win-rates.png/320x480bb.jpg" width="31%" alt="Ink combinations, win rates and match counts at DLC London"></a>
+  <a href="https://github.com/mrprince87/inkbook#on-tournament-day"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a2/4d/1c/a24d1cf3-e846-2dd2-da35-1b15093b9362/03-standings.png/320x480bb.jpg" width="31%" alt="Tournament standings with points and records by round"></a>
+  <a href="https://github.com/mrprince87/inkbook#on-tournament-day"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/da/67/f1/da67f180-805d-6bee-87ab-dbc77beeed29/download.png/320x480bb.jpg" width="31%" alt="InkBook on iPhone, App Store screenshot 2"></a>
+  <a href="https://github.com/mrprince87/inkbook#between-events"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9e/18/e9/9e18e9a3-adbe-1fb5-38e6-545aa0649881/05-explore-stores.png/320x480bb.jpg" width="31%" alt="Explore map showing nearby stores and events"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/mrprince87/inkbook#between-events"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/32/fa/ef/32faef31-8ce7-681b-e355-588a3865859d/06-dlc-london-win-rates.png/320x480bb.jpg" width="31%" alt="Ink combinations, win rates and match counts at DLC London"></a>
 </p>
 
 **Follow the standings.** Check tiebreakers and see how many matches are still going. Follow individual players in a tournament to keep up with their results, even from home.
