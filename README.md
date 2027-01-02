@@ -7,7 +7,7 @@
   <a href="https://github.com/mrprince87/inkbook#between-events"><img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/75/c3/fc/75c3fc14-a008-4fbc-2f33-eedb75f93f6a/04-share-recap.png/320x480bb.jpg" width="31%" alt="Tournament recap card with options for sharing results"></a>
 </p>
 
-**[Explore InkBook](https://github.com/mrprince87/inkbook)** · [Download on the App Store](https://apps.apple.com/us/app/id6794263817) · [What’s new in 1.2.2](https://github.com/mrprince87/inkbook/blob/main/RELEASES.md)
+**[Explore InkBook](https://github.com/mrprince87/inkbook)** · [Download on the App Store](https://apps.apple.com/us/app/id6794263817) · [What’s new in 1.2.3](https://github.com/mrprince87/inkbook/blob/main/RELEASES.md)
 
 **Find your table.** Get a notification when pairings go up. Open Home to see who you’re playing, where to sit and how much time is left. Pin your event to the top of Home or use the quick switcher to move between tournaments.
 
